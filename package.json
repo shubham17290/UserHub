@@ -9,7 +9,8 @@
   },
   "name": "phase-07-node-with-sql",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express + MySQL user directory: search users and edit usernames inline (Node with SQL learning project).",
+  "private": true,
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
@@ -18,8 +19,19 @@
     "check-db": "node scripts/check-db.js",
     "test": "node --test"
   },
-  "keywords": [],
-  "author": "shubham",
-  "license": "ISC",
-  "type": "commonjs"
+  "keywords": ["nodejs", "express", "mysql", "ejs", "faker", "sql", "learning-project"],
+  "author": "Shubham Maurya",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shubham17290/UserHub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shubham17290/UserHub/issues"
+  },
+  "homepage": "https://github.com/shubham17290/UserHub#readme"
 }

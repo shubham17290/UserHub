@@ -1,0 +1,52 @@
+name: 🐛 Bug report
+description: Kuch kaam nahi kar raha? Yahan report karo.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Kya hua?
+      description: Bug ka clear description likho.
+      placeholder: "Jaise: /user page 500 error deta hai jab..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Kaise reproduce ho sakta hai?
+      placeholder: |
+        1. `npm start`
+        2. http://localhost:8080/user kholo
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Kya hona chahiye tha?
+    validations:
+      required: true
+
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version
+      placeholder: "node -v — e.g. v24.11.0"
+
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: "Windows 11 / macOS 14 / Ubuntu 24.04"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error logs / screenshots
+      description: Terminal ya browser console ka error paste karo (secrets hata dena).
+      render: shell

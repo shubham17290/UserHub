@@ -1,4 +1,10 @@
-# Phase 07 — Node with SQL
+# Phase 07 — Node with SQL (UserHub)
+
+[![CI](https://github.com/shubham17290/UserHub/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham17290/UserHub/actions/workflows/ci.yml)
+![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933?logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5.x-000000?logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 Express + MySQL learning project: home page par total users count, `/user` par saare
 users (search + edit username ke saath). Fake users Faker se seed hote hain.
@@ -69,3 +75,30 @@ Saare commands project root se chalao (`.env` wahi se load hota hai).
 ```powershell
 $env:Path += ";C:\Program Files\MySQL\MySQL Server 8.0\bin"
 ```
+
+## Tech stack
+
+| Layer | Tools |
+|---|---|
+| Runtime | Node.js ≥ 20 (CommonJS) |
+| Server | Express 5 |
+| Database | MySQL 8 (`mysql2/promise` connection pool) |
+| Views | EJS |
+| Seed data | `@faker-js/faker` |
+| Tests | `node:test` + fake pool (MySQL ki zaroorat nahi) |
+
+## Routes
+
+| Method | Path | Kya karta hai |
+|---|---|---|
+| `GET` | `/` | Home — total users count |
+| `GET` | `/user` | Saare users list (search + inline username edit) |
+| `POST` | `/user/:userId/username` | Username update (validation ke saath) |
+
+## Contributing
+
+Contribution steps ke liye [CONTRIBUTING.md](CONTRIBUTING.md) dekho.
+
+## License
+
+[MIT](LICENSE) © 2026 Shubham Maurya

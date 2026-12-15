@@ -1,0 +1,26 @@
+name: ✨ Feature request
+description: Koi naya idea ya improvement suggest karo.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: Ye feature kyun chahiye? Konsi problem solve hoti hai?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Kya add/change karna hai?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Koi aur approach socha tha? (optional)

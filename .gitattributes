@@ -1,0 +1,11 @@
+# Normalize line endings in the repo; checkout keeps platform defaults.
+* text=auto
+
+# Binary-ish assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
